@@ -76,7 +76,11 @@
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr)); gap: 40px 28px">
 
 <article data-cat="doc">
+<button type="button" class="play-card" data-video="848191/aaaca7de-d1bd-44d0-8f5f-bf1ccaedbc09" aria-label="Play the From West Baltimore trailer">
 <img loading="lazy" src="images/work-from-west-baltimore.jpg" alt="From West Baltimore team on the red carpet at the Emmy Awards" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: center top; border-radius: 4px; display: block">
+<span class="play-badge" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 14 14"><path d="M4 2 12 7 4 12Z" fill="#fff"/></svg></span>
+<span class="play-label">Watch trailer</span>
+</button>
 <p style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #ff4d54">Documentary series · MPT</p>
 <h3 class="h" style="margin: 0; font-size: 32px; line-height: 1.1">From West Baltimore</h3>
 <p style="margin: 6px 0 0; font-size: 15px; color: #c9c6c1">Associate and assistant producer, second camera, and location sound across six years of the series. Two Emmy nominations.</p>
@@ -242,6 +246,11 @@
 </footer>
 
 </div>
+
+<dialog id="video-modal" aria-label="Video player">
+<button type="button" class="modal-close" aria-label="Close video">&times;</button>
+<div class="modal-frame"><iframe title="Video player" allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+</dialog>
 <script src="script.js"></script>
 </body>
 </html>

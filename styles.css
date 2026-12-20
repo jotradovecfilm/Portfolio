@@ -25,3 +25,21 @@ article[hidden] { display: none; }
   .photo-row img { flex: 1 1 100% !important; }
   .bts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
 }
+
+/* Click-to-play cards */
+.play-card { position: relative; display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; border-radius: 4px; overflow: hidden; }
+.play-card img { transition: transform 0.3s ease, filter 0.3s ease; }
+.play-card:hover img { transform: scale(1.03); filter: brightness(0.8); }
+.play-badge { position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%;
+  background: #ff1f28; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(0,0,0,0.45); }
+.play-badge svg { margin-left: 3px; }
+.play-label { position: absolute; left: 12px; bottom: 12px; padding: 4px 10px; border-radius: 999px; background: rgba(0,0,0,0.65);
+  color: #f4f2ee; font: 600 13px Inter, system-ui, sans-serif; }
+
+/* Video lightbox */
+#video-modal { width: min(1100px, 94vw); padding: 0; border: 0; background: transparent; overflow: visible; }
+#video-modal::backdrop { background: rgba(0,0,0,0.85); }
+.modal-frame { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: 6px; overflow: hidden; }
+.modal-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.modal-close { position: absolute; top: -48px; right: 0; width: 40px; height: 40px; border: 0; border-radius: 50%;
+  background: #f4f2ee; color: #141416; font-size: 26px; line-height: 1; cursor: pointer; }
