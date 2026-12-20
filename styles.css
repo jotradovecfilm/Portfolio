@@ -55,3 +55,6 @@ article[hidden] { display: none; }
 .org-name { font-family: "Barlow Condensed", sans-serif; font-weight: 600; font-size: 19px; line-height: 1.1; text-transform: uppercase; letter-spacing: 0.02em; color: #3a3a40; }
 @media (max-width: 1100px) { .org-grid { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 700px) { .org-grid { grid-template-columns: repeat(2, 1fr); gap: 28px 24px; } .org-grid li { height: 64px; } .org-grid img { max-height: 52px; } .org-name { font-size: 16px; } }
+
+/* Hero intro lines up with the top of the headline on wide screens */
+@media (min-width: 900px) { .hero-side { margin-top: 52px; } }
