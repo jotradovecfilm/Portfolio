@@ -61,5 +61,5 @@ article[hidden] { display: none; }
 .hero-logo { display: none; }
 @media (min-width: 900px) {
   .hero-side { justify-content: space-between; gap: 72px; }
-  .hero-logo { display: block; width: 240px; max-width: 100%; height: auto; margin-top: 6px; }
+  .hero-logo { display: block; width: 290px; max-width: 100%; height: auto; margin-top: 6px; }
 }
