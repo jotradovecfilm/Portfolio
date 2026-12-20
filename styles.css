@@ -66,6 +66,6 @@ article[hidden] { display: none; }
 
 /* Student quotes under the teaching numbers */
 .quotes { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
-.quote { margin: 0; padding: 4px 0 4px 18px; border-left: 3px solid #ff1f28; }
+.quote { margin: 0; padding: 4px 0 4px 18px; border-left: 3px solid #ff4d54; }
 .quote blockquote { margin: 0 0 6px; font-size: 16px; line-height: 1.5; color: #e4e1dc; }
 .quote figcaption { font-size: 13px; color: #8d8a85; }
