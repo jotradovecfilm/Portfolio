@@ -32,9 +32,9 @@ article[hidden] { display: none; }
 .play-card:hover img { transform: scale(1.03); filter: brightness(0.8); }
 .play-pill { position: absolute; right: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 8px; padding: 5px 14px 5px 5px;
   border-radius: 999px; background: rgba(0,0,0,0.7); color: #f4f2ee; font: 600 13px Inter, system-ui, sans-serif; transition: background 0.2s ease; }
-.play-dot { width: 30px; height: 30px; border-radius: 50%; background: #ff1f28; display: flex; align-items: center; justify-content: center; }
+.play-dot { width: 30px; height: 30px; border-radius: 50%; background: #ff4d54; display: flex; align-items: center; justify-content: center; }
 .play-dot svg { margin-left: 2px; }
-.play-card:hover .play-pill { background: #d9141c; }
+.play-card:hover .play-pill { background: #e8424a; }
 .soon-card { position: relative; border-radius: 4px; overflow: hidden; }
 .soon-pill { position: absolute; right: 12px; bottom: 12px; padding: 10px 16px; border-radius: 999px; background: rgba(0,0,0,0.7);
   color: #f4f2ee; font: 600 13px Inter, system-ui, sans-serif; letter-spacing: 0.02em; }
