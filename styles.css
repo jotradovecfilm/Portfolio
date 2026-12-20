@@ -57,4 +57,9 @@ article[hidden] { display: none; }
 @media (max-width: 700px) { .org-grid { grid-template-columns: repeat(2, 1fr); gap: 28px 24px; } .org-grid li { height: 64px; } .org-grid img { max-height: 52px; } .org-name { font-size: 16px; } }
 
 /* Hero intro lines up with the top of the headline on wide screens */
-@media (min-width: 900px) { .hero-side { margin-top: 52px; } }
+.hero-side { display: flex; flex-direction: column; justify-content: flex-end; }
+.hero-logo { display: none; }
+@media (min-width: 900px) {
+  .hero-side { justify-content: space-between; gap: 40px; }
+  .hero-logo { display: block; width: 300px; max-width: 100%; height: auto; margin-top: 6px; }
+}
