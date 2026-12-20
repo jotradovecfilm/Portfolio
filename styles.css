@@ -60,6 +60,6 @@ article[hidden] { display: none; }
 .hero-side { display: flex; flex-direction: column; justify-content: flex-end; }
 .hero-logo { display: none; }
 @media (min-width: 900px) {
-  .hero-side { justify-content: space-between; gap: 40px; }
-  .hero-logo { display: block; width: 300px; max-width: 100%; height: auto; margin-top: 6px; }
+  .hero-side { justify-content: space-between; gap: 72px; }
+  .hero-logo { display: block; width: 240px; max-width: 100%; height: auto; margin-top: 6px; }
 }
