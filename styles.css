@@ -48,7 +48,7 @@ article[hidden] { display: none; }
   background: #f4f2ee; color: #141416; font-size: 26px; line-height: 1; cursor: pointer; }
 
 /* Organizations */
-.clients-band { background: #fff; margin: 24px 0 48px; }
+.clients-band { background: #ecebe8; margin: 24px 0 48px; }
 .org-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 40px 36px; align-items: center; }
 .org-grid li { display: flex; align-items: center; justify-content: center; text-align: center; height: 80px; }
 .org-grid img { display: block; max-width: 100%; max-height: 64px; object-fit: contain; }
