@@ -48,9 +48,10 @@ article[hidden] { display: none; }
   background: #f4f2ee; color: #141416; font-size: 26px; line-height: 1; cursor: pointer; }
 
 /* Organizations */
-.org-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
-.org-grid li { display: flex; align-items: center; justify-content: center; text-align: center; height: 116px; padding: 16px; border-radius: 6px; background: #fff; }
+.clients-band { background: #fff; margin: 24px 0 48px; }
+.org-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 40px 36px; align-items: center; }
+.org-grid li { display: flex; align-items: center; justify-content: center; text-align: center; height: 80px; }
 .org-grid img { display: block; max-width: 100%; max-height: 64px; object-fit: contain; }
-.org-name { font-family: "Barlow Condensed", sans-serif; font-weight: 600; font-size: 18px; line-height: 1.1; text-transform: uppercase; letter-spacing: 0.02em; color: #2a2a2f; }
+.org-name { font-family: "Barlow Condensed", sans-serif; font-weight: 600; font-size: 19px; line-height: 1.1; text-transform: uppercase; letter-spacing: 0.02em; color: #3a3a40; }
 @media (max-width: 1100px) { .org-grid { grid-template-columns: repeat(4, 1fr); } }
-@media (max-width: 700px) { .org-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; } .org-grid li { height: 96px; padding: 12px; } .org-grid img { max-height: 52px; } .org-name { font-size: 16px; } }
+@media (max-width: 700px) { .org-grid { grid-template-columns: repeat(2, 1fr); gap: 28px 24px; } .org-grid li { height: 64px; } .org-grid img { max-height: 52px; } .org-name { font-size: 16px; } }
