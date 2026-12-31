@@ -78,3 +78,8 @@ article[hidden] { display: none; }
 .student-thumb img { width: 56px; opacity: 0.5; }
 .student-eyebrow { margin: 16px 0 4px; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #a9a7a3; }
 @media (max-width: 900px) { .student-grid { grid-template-columns: 1fr; } }
+@media (min-width: 1101px) {
+  .org-grid { grid-template-columns: repeat(12, 1fr); }
+  .org-grid li { grid-column: span 2; }
+  .org-grid li:nth-child(6n+1):nth-last-child(5) { grid-column: 2 / span 2; }
+}
