@@ -72,6 +72,13 @@
 <section id="work" style="max-width: 1240px; margin: 0 auto; padding: 96px 32px 48px">
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: space-between; margin-bottom: 36px">
 <h2 class="h" style="margin: 0; font-size: clamp(40px, 7vw, 64px); line-height: 1">Selected work</h2>
+<div role="group" aria-label="Filter work" style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>
+<button type="button" class="filter" data-filter="doc" aria-pressed="false">Documentary</button>
+<button type="button" class="filter" data-filter="live" aria-pressed="false">Live and events</button>
+<button type="button" class="filter" data-filter="camp" aria-pressed="false">Campaigns</button>
+<button type="button" class="filter" data-filter="nar" aria-pressed="false">Narrative</button>
+</div>
 </div>
 
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr)); gap: 40px 28px">
@@ -134,6 +141,16 @@
 <p style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #ff4d54">Short film · 48 Hour Film Project</p>
 <h3 class="h" style="margin: 0; font-size: 32px; line-height: 1.1">Push of a Button</h3>
 <p style="margin: 6px 0 0; font-size: 15px; color: #c9c6c1">Writer and director. The film won First Runner Up, Best of Baltimore, plus Best Sound Design and Best Editing, 2016.</p>
+</article>
+
+<article data-cat="nar">
+<button type="button" class="play-card" data-video="848191/0b6c62f5-1289-4b1d-808f-bb24ac97686a" aria-label="Play Saving Throw">
+<img loading="lazy" src="images/work-saving-throw.jpg?v=3" alt="Saving Throw film poster over a blurred behind-the-scenes shot of the cast at the game table" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; display: block">
+<span class="play-pill"><span class="play-dot" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 14 14"><path d="M4 2 12 7 4 12Z" fill="#fff"/></svg></span>Watch the film</span>
+</button>
+<p style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #ff4d54">Short film · 48 Hour Film Project</p>
+<h3 class="h" style="margin: 0; font-size: 32px; line-height: 1.1">Saving Throw</h3>
+<p style="margin: 6px 0 0; font-size: 15px; color: #c9c6c1">Writer and director of an eight-minute short film made in 48 hours, 2019.</p>
 </article>
 
 </div>
@@ -348,7 +365,7 @@
 <button type="button" class="modal-close" aria-label="Close video">&times;</button>
 <div class="modal-frame"><iframe title="Video player" allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
 </dialog>
-<script src="script.js?v=202612202142"></script>
+<script src="script.js?v=202612311530"></script>
 <script data-goatcounter="https://videojeffo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
